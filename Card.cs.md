@@ -1,4 +1,3 @@
-# Card.cs
 _Model class for each separate card object used in the application_
 
 ## Class members
