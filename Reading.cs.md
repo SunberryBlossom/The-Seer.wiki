@@ -13,7 +13,7 @@ Public guid property for storing a unique ID.
 Public guid property for storing the unique ID of the user connected to the reading object.
 
 #### Type
-Public **ReadingType** property, specifying the type of reading the object is, i.e. "Four card spread" or a more personal name like "Four lords".
+Public **SpreadType** property, specifying the type of reading the object is, i.e. "Four card spread" or a more personal name like "Four lords".
 
 #### Deck
 Public **DeckType** to store which deck the card belongs to. Uses the DeckType enum.
