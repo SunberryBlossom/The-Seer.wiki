@@ -1,4 +1,5 @@
-_Model class for each separate card object used in the application_
+## Design
+Model class for each separate card object used in the application. Connected to a JSON file for storage.
 
 ## Class members
 
@@ -23,12 +24,12 @@ Two required strings to store the meaning and interpretation of a card's positio
 #### IsReversed
 public bool where true equals reversed positioning and false the opposite. Initially set to false.
 
-## Constructors
+### Constructors
 The class contains two constructors. One that takes values for each property as method parameters, and one that takes 0 parameters for JSON-deserialization.
 
-## Methods
-### GetMeaning()
+### Methods
+#### GetMeaning()
 Public method that returns a string: Returns the meaning of the card based on the state of IsReversed bool.
 
-### SetUpright() & SetReversed()
+#### SetUpright() & SetReversed()
 Setter methods that sets the IsReversed bool accoringly to their method names.
